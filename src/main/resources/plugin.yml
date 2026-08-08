@@ -1,0 +1,16 @@
+name: NoticePlugin
+version: 1.0.0
+main: com.lcxws.notice.NoticePlugin
+api-version: '1.20'
+description: 公告同意插件：入服强制阅读公告并完成"放纸+点羊毛"验证，支持动态更新公告与强制重新确认
+author: lcxws
+
+commands:
+  notice:
+    description: 公告管理命令
+    usage: /notice [set <内容>|all|reload]
+
+permissions:
+  notice.admin:
+    description: 允许设置公告、强制所有在线玩家重新确认
+    default: op
